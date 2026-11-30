@@ -56,7 +56,7 @@ Argo CD renders with `helm template`, where `lookup` returns nothing, so the `-a
 
 ### JWT keys
 
-A pre-install/pre-upgrade `Job` (`job-jwt-keys-secret-generator.yaml`) generates an RSA key pair and stores it in a `<fullname>-jwt-keys` secret if one does not yet exist. The `role-secret-creator` Role + RoleBinding grant the job the necessary RBAC to create secrets.
+A pre-install/pre-upgrade `Job` (`job-jwt-keys-secret-generator.yaml`) generates an RSA key pair and stores it in a `<fullname>-jwt-keys` secret if one does not yet exist. The same file holds its own ServiceAccount, Role and RoleBinding (`<fullname>-jwt-keys-secret-generator`), as hooks with weight -10 so they exist before the Job runs on a fresh install; the script uses `set -e` so a refused `kubectl create` fails the Job instead of reporting success.
 
 ### PostgreSQL DATABASE_URL construction
 
