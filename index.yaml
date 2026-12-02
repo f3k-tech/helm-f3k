@@ -3,7 +3,22 @@ entries:
   api-platform:
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.542733155Z"
+    created: "2026-12-02T14:43:27.967402002Z"
+    dependencies:
+    - condition: mariadb.enabled
+      name: mariadb
+      repository: https://charts.bitnami.com/bitnami
+      version: 20.4.2
+    description: A Helm chart for Kubernetes
+    digest: ea92a18d64f051f51235cc75d6ebe759710db00592fa77de8631dcb715795b41
+    name: api-platform
+    type: application
+    urls:
+    - https://f3k-tech.github.io/helm-f3k/api-platform-0.5.4.tgz
+    version: 0.5.4
+  - apiVersion: v2
+    appVersion: "12"
+    created: "2026-12-02T14:43:27.962277139Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -18,7 +33,7 @@ entries:
     version: 0.5.3
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.534969574Z"
+    created: "2026-12-02T14:43:27.956751155Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -33,7 +48,7 @@ entries:
     version: 0.5.2
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.524870122Z"
+    created: "2026-12-02T14:43:27.951327408Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -48,7 +63,7 @@ entries:
     version: 0.5.1
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.516854477Z"
+    created: "2026-12-02T14:43:27.946774412Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -63,7 +78,7 @@ entries:
     version: 0.5.0
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.507397927Z"
+    created: "2026-12-02T14:43:27.941000756Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -78,7 +93,7 @@ entries:
     version: 0.3.3
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.499842038Z"
+    created: "2026-12-02T14:43:27.936492735Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -93,7 +108,7 @@ entries:
     version: 0.3.2
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.490337565Z"
+    created: "2026-12-02T14:43:27.931056795Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -108,7 +123,7 @@ entries:
     version: 0.3.1
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.481704516Z"
+    created: "2026-12-02T14:43:27.925801273Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -123,7 +138,7 @@ entries:
     version: 0.3.0
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.441677757Z"
+    created: "2026-12-02T14:43:27.900538419Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -138,7 +153,7 @@ entries:
     version: 0.2.40
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.428316416Z"
+    created: "2026-12-02T14:43:27.893615101Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -153,7 +168,7 @@ entries:
     version: 0.2.39
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.421845354Z"
+    created: "2026-12-02T14:43:27.888120505Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -168,7 +183,7 @@ entries:
     version: 0.2.38
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.418396162Z"
+    created: "2026-12-02T14:43:27.884773981Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -183,7 +198,7 @@ entries:
     version: 0.2.37
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.41350869Z"
+    created: "2026-12-02T14:43:27.878318579Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -198,7 +213,7 @@ entries:
     version: 0.2.36
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.407885817Z"
+    created: "2026-12-02T14:43:27.87180258Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -213,7 +228,7 @@ entries:
     version: 0.2.35
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.402249883Z"
+    created: "2026-12-02T14:43:27.865316337Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -228,7 +243,7 @@ entries:
     version: 0.2.34
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.396113991Z"
+    created: "2026-12-02T14:43:27.859270724Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -243,7 +258,7 @@ entries:
     version: 0.2.33
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.392681664Z"
+    created: "2026-12-02T14:43:27.855930982Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -258,7 +273,7 @@ entries:
     version: 0.2.32
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.388937565Z"
+    created: "2026-12-02T14:43:27.850749176Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -273,7 +288,7 @@ entries:
     version: 0.2.31
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.384509758Z"
+    created: "2026-12-02T14:43:27.844517358Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -288,7 +303,7 @@ entries:
     version: 0.2.30
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.375975327Z"
+    created: "2026-12-02T14:43:27.83417769Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -303,7 +318,7 @@ entries:
     version: 0.2.29
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.37248691Z"
+    created: "2026-12-02T14:43:27.830874546Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -318,7 +333,7 @@ entries:
     version: 0.2.28
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.369004592Z"
+    created: "2026-12-02T14:43:27.826291725Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -333,7 +348,7 @@ entries:
     version: 0.2.27
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.364252081Z"
+    created: "2026-12-02T14:43:27.822973674Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -348,7 +363,7 @@ entries:
     version: 0.2.26
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.3590167Z"
+    created: "2026-12-02T14:43:27.818631373Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -363,7 +378,7 @@ entries:
     version: 0.2.25
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.353647994Z"
+    created: "2026-12-02T14:43:27.815370699Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -378,7 +393,7 @@ entries:
     version: 0.2.24
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.347645796Z"
+    created: "2026-12-02T14:43:27.812135132Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -393,7 +408,7 @@ entries:
     version: 0.2.23
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.344299833Z"
+    created: "2026-12-02T14:43:27.807965266Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -408,7 +423,7 @@ entries:
     version: 0.2.22
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.338938035Z"
+    created: "2026-12-02T14:43:27.804701125Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -423,7 +438,7 @@ entries:
     version: 0.2.21
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.33559795Z"
+    created: "2026-12-02T14:43:27.800309444Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -438,7 +453,7 @@ entries:
     version: 0.2.20
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.326821967Z"
+    created: "2026-12-02T14:43:27.793294657Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -453,7 +468,7 @@ entries:
     version: 0.2.19
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.323347321Z"
+    created: "2026-12-02T14:43:27.789324749Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -468,7 +483,7 @@ entries:
     version: 0.2.18
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.318321036Z"
+    created: "2026-12-02T14:43:27.786038628Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -483,7 +498,7 @@ entries:
     version: 0.2.17
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.314896672Z"
+    created: "2026-12-02T14:43:27.781904127Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -498,7 +513,7 @@ entries:
     version: 0.2.16
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.310761862Z"
+    created: "2026-12-02T14:43:27.778581828Z"
     dependencies:
     - condition: mariadb.enabled
       name: mariadb
@@ -513,7 +528,7 @@ entries:
     version: 0.2.15
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.306685479Z"
+    created: "2026-12-02T14:43:27.773988112Z"
     dependencies:
     - condition: mysql.enabled
       name: mariadb
@@ -528,7 +543,7 @@ entries:
     version: 0.2.14
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.301846082Z"
+    created: "2026-12-02T14:43:27.770629605Z"
     dependencies:
     - condition: mysql.enabled
       name: mariadb
@@ -543,7 +558,7 @@ entries:
     version: 0.2.13
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.298406934Z"
+    created: "2026-12-02T14:43:27.767301526Z"
     dependencies:
     - condition: mysql.enabled
       name: mariadb
@@ -558,7 +573,7 @@ entries:
     version: 0.2.12
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.294872267Z"
+    created: "2026-12-02T14:43:27.762731012Z"
     dependencies:
     - condition: mysql.enabled
       name: mysql
@@ -573,7 +588,7 @@ entries:
     version: 0.2.11
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.289221534Z"
+    created: "2026-12-02T14:43:27.75916093Z"
     dependencies:
     - condition: mysql.enabled
       name: mysql
@@ -588,7 +603,7 @@ entries:
     version: 0.2.10
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.474460168Z"
+    created: "2026-12-02T14:43:27.92143192Z"
     dependencies:
     - condition: mysql.enabled
       name: mysql
@@ -603,7 +618,7 @@ entries:
     version: 0.2.9
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.466690106Z"
+    created: "2026-12-02T14:43:27.916779446Z"
     dependencies:
     - condition: mysql.enabled
       name: mysql
@@ -618,7 +633,7 @@ entries:
     version: 0.2.8
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.460917515Z"
+    created: "2026-12-02T14:43:27.913213071Z"
     dependencies:
     - condition: mysql.enabled
       name: mysql
@@ -633,7 +648,7 @@ entries:
     version: 0.2.7
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.45320095Z"
+    created: "2026-12-02T14:43:27.908898524Z"
     dependencies:
     - condition: mysql.enabled
       name: mysql
@@ -648,7 +663,7 @@ entries:
     version: 0.2.6
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.447447742Z"
+    created: "2026-12-02T14:43:27.90522026Z"
     dependencies:
     - condition: mysql.enabled
       name: mysql
@@ -663,7 +678,7 @@ entries:
     version: 0.2.5
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.434214778Z"
+    created: "2026-12-02T14:43:27.897232801Z"
     dependencies:
     - condition: mysql.enabled
       name: mysql
@@ -678,7 +693,7 @@ entries:
     version: 0.2.4
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.380852376Z"
+    created: "2026-12-02T14:43:27.837804888Z"
     dependencies:
     - condition: mysql.enabled
       name: mysql
@@ -693,7 +708,7 @@ entries:
     version: 0.2.3
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.330459755Z"
+    created: "2026-12-02T14:43:27.797029404Z"
     dependencies:
     - condition: mysql.enabled
       name: mysql
@@ -708,7 +723,7 @@ entries:
     version: 0.2.2
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.283317885Z"
+    created: "2026-12-02T14:43:27.754865379Z"
     dependencies:
     - condition: mysql.enabled
       name: mysql
@@ -723,7 +738,7 @@ entries:
     version: 0.2.1
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.276712968Z"
+    created: "2026-12-02T14:43:27.751324301Z"
     dependencies:
     - condition: mysql.enabled
       name: mysql
@@ -738,7 +753,7 @@ entries:
     version: 0.2.0
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.24717517Z"
+    created: "2026-12-02T14:43:27.723761316Z"
     dependencies:
     - condition: mysql.enabled
       name: mysql
@@ -753,7 +768,7 @@ entries:
     version: 0.1.16
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.241711193Z"
+    created: "2026-12-02T14:43:27.719085365Z"
     dependencies:
     - condition: mysql.enabled
       name: mysql
@@ -768,7 +783,7 @@ entries:
     version: 0.1.15
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.237635213Z"
+    created: "2026-12-02T14:43:27.715498403Z"
     dependencies:
     - condition: mysql.enabled
       name: mysql
@@ -783,7 +798,7 @@ entries:
     version: 0.1.14
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.232352024Z"
+    created: "2026-12-02T14:43:27.711755789Z"
     dependencies:
     - condition: mysql.enabled
       name: mysql
@@ -798,7 +813,7 @@ entries:
     version: 0.1.13
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.228491285Z"
+    created: "2026-12-02T14:43:27.70656761Z"
     dependencies:
     - condition: mysql.enabled
       name: mysql
@@ -813,7 +828,7 @@ entries:
     version: 0.1.12
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.222546409Z"
+    created: "2026-12-02T14:43:27.702695155Z"
     dependencies:
     - condition: mysql.enabled
       name: mysql
@@ -828,7 +843,7 @@ entries:
     version: 0.1.11
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.218286674Z"
+    created: "2026-12-02T14:43:27.697415852Z"
     dependencies:
     - condition: mysql.enabled
       name: mysql
@@ -843,7 +858,7 @@ entries:
     version: 0.1.10
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.272999784Z"
+    created: "2026-12-02T14:43:27.746896536Z"
     dependencies:
     - condition: mysql.enabled
       name: mysql
@@ -858,7 +873,7 @@ entries:
     version: 0.1.9
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.269229149Z"
+    created: "2026-12-02T14:43:27.743304323Z"
     dependencies:
     - condition: mysql.enabled
       name: mysql
@@ -873,7 +888,7 @@ entries:
     version: 0.1.8
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.263843879Z"
+    created: "2026-12-02T14:43:27.738730883Z"
     dependencies:
     - condition: mysql.enabled
       name: mysql
@@ -888,7 +903,7 @@ entries:
     version: 0.1.7
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.260223454Z"
+    created: "2026-12-02T14:43:27.735224039Z"
     dependencies:
     - condition: mysql.enabled
       name: mysql
@@ -903,7 +918,7 @@ entries:
     version: 0.1.6
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.254657817Z"
+    created: "2026-12-02T14:43:27.731722045Z"
     dependencies:
     - condition: mysql.enabled
       name: mysql
@@ -918,7 +933,7 @@ entries:
     version: 0.1.5
   - apiVersion: v2
     appVersion: "12"
-    created: "2026-11-26T07:46:38.250933561Z"
+    created: "2026-12-02T14:43:27.727338951Z"
     dependencies:
     - condition: mysql.enabled
       name: mysql
@@ -934,7 +949,7 @@ entries:
   basic-app:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.555632793Z"
+    created: "2026-12-02T14:43:27.974633658Z"
     description: A Helm chart basic apps
     digest: fe5bf4210bbe945302d45139b1266ce9577a6f2bd8fe44a554eb84d5a12ff13d
     name: basic-app
@@ -944,7 +959,7 @@ entries:
     version: 0.0.25
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.555032427Z"
+    created: "2026-12-02T14:43:27.974221057Z"
     description: A Helm chart basic apps
     digest: 4b9359e46d5939d2b7145dd30f12fee35591208c6abadd48f6722d68ca921a7e
     name: basic-app
@@ -954,7 +969,7 @@ entries:
     version: 0.0.24
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.554431565Z"
+    created: "2026-12-02T14:43:27.973805542Z"
     description: A Helm chart basic apps
     digest: a616e42bcbde0627275959535056f99dcbe43ca4fb6c2d8a4ea5bd91719f9fa5
     name: basic-app
@@ -964,7 +979,7 @@ entries:
     version: 0.0.23
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.553818134Z"
+    created: "2026-12-02T14:43:27.973413471Z"
     description: A Helm chart basic apps
     digest: 3185f940cc151509f55a419f4e0179c7ced9ed5d572f686bc7cfb87bbf75ab19
     name: basic-app
@@ -974,7 +989,7 @@ entries:
     version: 0.0.22
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.553219766Z"
+    created: "2026-12-02T14:43:27.973007192Z"
     description: A Helm chart basic apps
     digest: 1b974b6cd325e7a94986ad22a5b78aaf07bd3766576631f55f1f867f2bfaa01a
     name: basic-app
@@ -984,7 +999,7 @@ entries:
     version: 0.0.21
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.552641337Z"
+    created: "2026-12-02T14:43:27.97262009Z"
     description: A Helm chart basic apps
     digest: b62dd170c39d9aa03725e380cf674ebb96f7d9aa768f06b2ad44a1b0e2e4ec05
     name: basic-app
@@ -994,7 +1009,7 @@ entries:
     version: 0.0.20
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.551534884Z"
+    created: "2026-12-02T14:43:27.97188046Z"
     description: A Helm chart basic apps
     digest: a49e3638105a650c1be03a9bb6638f8fa2e9792ae0f8750c419f0099d669ae9e
     name: basic-app
@@ -1004,7 +1019,7 @@ entries:
     version: 0.0.19
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.550960812Z"
+    created: "2026-12-02T14:43:27.971516511Z"
     description: A Helm chart basic apps
     digest: 2f19acc2eca3927f8f7ab7d6fe2df01c44c4a5aec6a59b938a3f1941e55c29ea
     name: basic-app
@@ -1014,7 +1029,7 @@ entries:
     version: 0.0.18
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.550414272Z"
+    created: "2026-12-02T14:43:27.971142143Z"
     description: A Helm chart basic apps
     digest: 86f752dd96381f448a25ccdb71379c280cfb39d7b0870999f2dcc4730f252101
     name: basic-app
@@ -1024,7 +1039,7 @@ entries:
     version: 0.0.17
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.549844495Z"
+    created: "2026-12-02T14:43:27.970756192Z"
     description: A Helm chart basic apps
     digest: 09d9e7af51fd53cb5db44823f177ceb0a7ce0cf697b22fee2a9af7e43735bddb
     name: basic-app
@@ -1034,7 +1049,7 @@ entries:
     version: 0.0.16
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.549246973Z"
+    created: "2026-12-02T14:43:27.970383457Z"
     description: A Helm chart basic apps
     digest: b7873cbfc8b69cf974bcb1d25f6ef7a47f8410f3d5a814e1c474963202abcdd2
     name: basic-app
@@ -1044,7 +1059,7 @@ entries:
     version: 0.0.15
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.548526175Z"
+    created: "2026-12-02T14:43:27.969997036Z"
     description: A Helm chart basic apps
     digest: bf440801b87b6ce95647a4be759ea6c90018c4ff8892f141be9514a6abf12643
     name: basic-app
@@ -1054,7 +1069,7 @@ entries:
     version: 0.0.14
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.54757983Z"
+    created: "2026-12-02T14:43:27.969633568Z"
     description: A Helm chart basic apps
     digest: 177ee9dd296bcb81d0ea65e8e8f27cb50c63833732cef131dc457a9f889aaf3b
     name: basic-app
@@ -1064,7 +1079,7 @@ entries:
     version: 0.0.13
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.546366381Z"
+    created: "2026-12-02T14:43:27.969266793Z"
     description: A Helm chart basic apps
     digest: af93ff76139102369a8cc3a58c6d5530fe098606c00ba4f2230a2ac05a7feae1
     name: basic-app
@@ -1074,7 +1089,7 @@ entries:
     version: 0.0.12
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.54533288Z"
+    created: "2026-12-02T14:43:27.968844625Z"
     description: A Helm chart basic apps
     digest: b0d118bf0b95fbf2f4854c56190d4f77ffd7d1516d54b366655ae0d2ecc9fd43
     name: basic-app
@@ -1084,7 +1099,7 @@ entries:
     version: 0.0.11
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.544270574Z"
+    created: "2026-12-02T14:43:27.968468484Z"
     description: A Helm chart basic apps
     digest: 5d99aec3e33527490dafb743881801d3fa4455bf689750bd336b85ad488fd821
     name: basic-app
@@ -1094,7 +1109,7 @@ entries:
     version: 0.0.10
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.559939445Z"
+    created: "2026-12-02T14:43:27.978837431Z"
     description: A Helm chart basic apps
     digest: c4b2dd77aee4f5b64b51e58a4e165212dfbd82388896b58d9b02bb790155478f
     name: basic-app
@@ -1104,7 +1119,7 @@ entries:
     version: 0.0.9
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.559516281Z"
+    created: "2026-12-02T14:43:27.977489586Z"
     description: A Helm chart basic apps
     digest: f4163453fd3bb661ccc6f2865440fffc7508cae41b4e754bb8f73f30cdc03ca9
     name: basic-app
@@ -1114,7 +1129,7 @@ entries:
     version: 0.0.8
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.557340172Z"
+    created: "2026-12-02T14:43:27.976657614Z"
     description: A Helm chart basic apps
     digest: ddeefd640abc1e83cae21867b8e86782c1aa27265018203e5dbab961631862e9
     name: basic-app
@@ -1124,7 +1139,7 @@ entries:
     version: 0.0.7
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.556985203Z"
+    created: "2026-12-02T14:43:27.976188088Z"
     description: A Helm chart basic apps
     digest: 281e196d9e467ba82def8263e6c81cc22d15bf9eff405b44f31658795034ab51
     name: basic-app
@@ -1134,7 +1149,7 @@ entries:
     version: 0.0.6
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.556650008Z"
+    created: "2026-12-02T14:43:27.975719844Z"
     description: A Helm chart basic apps
     digest: efa352f778db8a65df6ddab7ba08453e272767876682f862c715f7005570b3c6
     name: basic-app
@@ -1144,7 +1159,7 @@ entries:
     version: 0.0.5
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.556279319Z"
+    created: "2026-12-02T14:43:27.975345486Z"
     description: A Helm chart basic apps
     digest: 077a60c71e234b29653bfab349af4fa4ce15aa6b6a4b8935001075ff0bb98939
     name: basic-app
@@ -1154,7 +1169,7 @@ entries:
     version: 0.0.4
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.555959247Z"
+    created: "2026-12-02T14:43:27.974982639Z"
     description: A Helm chart basic apps
     digest: 5ce52ab01ec748dfb7ee008f1ca7380446d7332ed390dc76a1ccd1d457a67a26
     name: basic-app
@@ -1164,7 +1179,7 @@ entries:
     version: 0.0.3
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.552038083Z"
+    created: "2026-12-02T14:43:27.972235312Z"
     description: A Helm chart basic apps
     digest: 629ce2defaa91e80158ee7799f410e15d10d7ef6af19cb18d2a2a25130ed6b1f
     name: basic-app
@@ -1174,7 +1189,7 @@ entries:
     version: 0.0.2
   - apiVersion: v2
     appVersion: 0.0.0
-    created: "2026-11-26T07:46:38.543501188Z"
+    created: "2026-12-02T14:43:27.968058509Z"
     description: A Helm chart basic apps
     digest: 262fb13a1bb161abcf27908d9d4f48250128a669314f837470ba447a292a9d6b
     name: basic-app
@@ -1185,7 +1200,7 @@ entries:
   mediamtx:
   - apiVersion: v2
     appVersion: 1.16.1
-    created: "2026-11-26T07:46:38.566317669Z"
+    created: "2026-12-02T14:43:27.98665955Z"
     description: Deploys the bluenviron MediaMTX streaming server with per‑protocol
       Services (RTSP, RTMP, HLS, WebRTC, SRT, SRTP/ICE) and templated Ingress/Gateway
       API HTTPRoute support, configurable via values.
@@ -1197,7 +1212,7 @@ entries:
     version: 0.161.14
   - apiVersion: v2
     appVersion: 1.16.1
-    created: "2026-11-26T07:46:38.565532302Z"
+    created: "2026-12-02T14:43:27.98564636Z"
     description: Deploys the bluenviron MediaMTX streaming server with per‑protocol
       Services (RTSP, RTMP, HLS, WebRTC, SRT, SRTP/ICE) and templated Ingress/Gateway
       API HTTPRoute support, configurable via values.
@@ -1209,7 +1224,7 @@ entries:
     version: 0.161.13
   - apiVersion: v2
     appVersion: 1.16.1
-    created: "2026-11-26T07:46:38.564731833Z"
+    created: "2026-12-02T14:43:27.984729399Z"
     description: Deploys the bluenviron MediaMTX streaming server with per‑protocol
       Services (RTSP, RTMP, HLS, WebRTC, SRT, SRTP/ICE) and templated Ingress/Gateway
       API HTTPRoute support, configurable via values.
@@ -1221,7 +1236,7 @@ entries:
     version: 0.161.12
   - apiVersion: v2
     appVersion: 1.16.1
-    created: "2026-11-26T07:46:38.563703334Z"
+    created: "2026-12-02T14:43:27.98367398Z"
     description: Deploys the bluenviron MediaMTX streaming server with per‑protocol
       Services (RTSP, RTMP, HLS, WebRTC, SRT, SRTP/ICE) and templated Ingress/Gateway
       API HTTPRoute support, configurable via values.
@@ -1233,7 +1248,7 @@ entries:
     version: 0.161.11
   - apiVersion: v2
     appVersion: 1.16.1
-    created: "2026-11-26T07:46:38.562933958Z"
+    created: "2026-12-02T14:43:27.982814596Z"
     description: Deploys the bluenviron MediaMTX streaming server with per‑protocol
       Services (RTSP, RTMP, HLS, WebRTC, SRT, SRTP/ICE) and templated Ingress/Gateway
       API HTTPRoute support, configurable via values.
@@ -1245,7 +1260,7 @@ entries:
     version: 0.161.10
   - apiVersion: v2
     appVersion: 1.16.1
-    created: "2026-11-26T07:46:38.574030844Z"
+    created: "2026-12-02T14:43:27.99361847Z"
     description: Deploys the bluenviron MediaMTX streaming server with per‑protocol
       Services (RTSP, RTMP, HLS, WebRTC, SRT, SRTP/ICE) and templated Ingress/Gateway
       API HTTPRoute support, configurable via values.
@@ -1257,7 +1272,7 @@ entries:
     version: 0.161.9
   - apiVersion: v2
     appVersion: 1.16.1
-    created: "2026-11-26T07:46:38.573274063Z"
+    created: "2026-12-02T14:43:27.992813618Z"
     description: Deploys the bluenviron MediaMTX streaming server with per‑protocol
       Services (RTSP, RTMP, HLS, WebRTC, SRT, SRTP/ICE) and templated Ingress/Gateway
       API HTTPRoute support, configurable via values.
@@ -1269,7 +1284,7 @@ entries:
     version: 0.161.8
   - apiVersion: v2
     appVersion: 1.16.1
-    created: "2026-11-26T07:46:38.572533328Z"
+    created: "2026-12-02T14:43:27.992032621Z"
     description: Deploys the bluenviron MediaMTX streaming server with per‑protocol
       Services (RTSP, RTMP, HLS, WebRTC, SRT, SRTP/ICE) and templated Ingress/Gateway
       API HTTPRoute support, configurable via values.
@@ -1281,7 +1296,7 @@ entries:
     version: 0.161.7
   - apiVersion: v2
     appVersion: 1.16.1
-    created: "2026-11-26T07:46:38.571757082Z"
+    created: "2026-12-02T14:43:27.991233169Z"
     description: Deploys the bluenviron MediaMTX streaming server with per‑protocol
       Services (RTSP, RTMP, HLS, WebRTC, SRT, SRTP/ICE) and templated Ingress/Gateway
       API HTTPRoute support, configurable via values.
@@ -1293,7 +1308,7 @@ entries:
     version: 0.161.6
   - apiVersion: v2
     appVersion: 1.16.1
-    created: "2026-11-26T07:46:38.570997307Z"
+    created: "2026-12-02T14:43:27.990458073Z"
     description: Deploys the bluenviron MediaMTX streaming server with per‑protocol
       Services (RTSP, RTMP, HLS, WebRTC, SRT, SRTP/ICE) and templated Ingress/Gateway
       API HTTPRoute support, configurable via values.
@@ -1305,7 +1320,7 @@ entries:
     version: 0.161.5
   - apiVersion: v2
     appVersion: 1.16.1
-    created: "2026-11-26T07:46:38.570249008Z"
+    created: "2026-12-02T14:43:27.989688477Z"
     description: Deploys the bluenviron MediaMTX streaming server with per‑protocol
       Services (RTSP, RTMP, HLS, WebRTC, SRT, SRTP/ICE) and templated Ingress/Gateway
       API HTTPRoute support, configurable via values.
@@ -1317,7 +1332,7 @@ entries:
     version: 0.161.4
   - apiVersion: v2
     appVersion: 1.16.1
-    created: "2026-11-26T07:46:38.569448422Z"
+    created: "2026-12-02T14:43:27.988905476Z"
     description: Deploys the bluenviron MediaMTX streaming server with per‑protocol
       Services (RTSP, RTMP, HLS, WebRTC, SRT, SRTP/ICE) and templated Ingress/Gateway
       API HTTPRoute support, configurable via values.
@@ -1329,7 +1344,7 @@ entries:
     version: 0.161.3
   - apiVersion: v2
     appVersion: 1.16.1
-    created: "2026-11-26T07:46:38.567527707Z"
+    created: "2026-12-02T14:43:27.988109461Z"
     description: Deploys the bluenviron MediaMTX streaming server with per‑protocol
       Services (RTSP, RTMP, HLS, WebRTC, SRT, SRTP/ICE) and templated Ingress/Gateway
       API HTTPRoute support, configurable via values.
@@ -1341,7 +1356,7 @@ entries:
     version: 0.161.2
   - apiVersion: v2
     appVersion: 1.16.1
-    created: "2026-11-26T07:46:38.562172534Z"
+    created: "2026-12-02T14:43:27.981978506Z"
     description: Deploys the bluenviron MediaMTX streaming server with per‑protocol
       Services (RTSP, RTMP, HLS, WebRTC, SRT, SRTP/ICE) and templated Ingress/Gateway
       API HTTPRoute support, configurable via values.
@@ -1353,7 +1368,7 @@ entries:
     version: 0.161.1
   - apiVersion: v2
     appVersion: 1.16.1
-    created: "2026-11-26T07:46:38.561442023Z"
+    created: "2026-12-02T14:43:27.981201707Z"
     description: Deploys the bluenviron MediaMTX streaming server with per‑protocol
       Services (RTSP, RTMP, HLS, WebRTC, SRT, SRTP/ICE) and templated Ingress/Gateway
       API HTTPRoute support, configurable via values.
@@ -1365,7 +1380,7 @@ entries:
     version: 0.161.0
   - apiVersion: v2
     appVersion: 1.16.0
-    created: "2026-11-26T07:46:38.560700408Z"
+    created: "2026-12-02T14:43:27.980348034Z"
     description: A Helm chart for Kubernetes
     digest: e278ce1cac67e35cdad36b391af3c9cc7a50db7041099000cf5e1c50e17a4683
     name: mediamtx
@@ -1376,7 +1391,7 @@ entries:
   panorama-server:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.579693425Z"
+    created: "2026-12-02T14:43:27.998560858Z"
     description: Creates and serves 360 panoramas
     digest: b297c7eb08f00c89b27878398f40d5b8ebb45daf5b15c1dff2a19699e73cd4af
     name: panorama-server
@@ -1386,7 +1401,7 @@ entries:
     version: 0.3.0
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.579241232Z"
+    created: "2026-12-02T14:43:27.998085881Z"
     description: Creates and serves 360 panoramas
     digest: 8c873d4e7745f2f539104a1c27d62cee0f058be760b8093671757cae6ca19434
     name: panorama-server
@@ -1396,7 +1411,7 @@ entries:
     version: 0.2.4
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.578735138Z"
+    created: "2026-12-02T14:43:27.997481573Z"
     description: Creates and serves 360 panoramas
     digest: 9036ada390f7d9911ad05abc8f880d7a869ddab8b1f8b415785b45ea614e738c
     name: panorama-server
@@ -1406,7 +1421,7 @@ entries:
     version: 0.2.3
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.577787676Z"
+    created: "2026-12-02T14:43:27.996624156Z"
     description: Creates and serves 360 panoramas
     digest: 98d041fe3ffb0cf9355e768921ed93f71748a20f582a8223c8e4fdd337cfd41c
     name: panorama-server
@@ -1416,7 +1431,7 @@ entries:
     version: 0.2.2
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.576482506Z"
+    created: "2026-12-02T14:43:27.995409833Z"
     description: Creates and serves 360 panoramas
     digest: 69fdbb750700539e1c2ed331139b4e07e821593ad55ad4f3af7b449dd47414e9
     name: panorama-server
@@ -1426,7 +1441,7 @@ entries:
     version: 0.2.1
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.575233439Z"
+    created: "2026-12-02T14:43:27.994623265Z"
     description: Creates and serves 360 panoramas
     digest: 5088b12173ef17316ab69a3a177ced6cd9dc72bd7606024102812019f060f8a4
     name: panorama-server
@@ -1436,7 +1451,7 @@ entries:
     version: 0.2.0
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.57446507Z"
+    created: "2026-12-02T14:43:27.994050647Z"
     description: Creates and serves 360 panoramas
     digest: 59e0bd235224289d4b76203f315cbe2ed59121ef768eb86c347c9f3e7be1c356
     name: panorama-server
@@ -1447,7 +1462,7 @@ entries:
   reviewsup:
   - apiVersion: v2
     appVersion: latest
-    created: "2026-11-26T07:46:38.58009145Z"
+    created: "2026-12-02T14:43:27.998983326Z"
     description: A Helm chart for Kubernetes
     digest: c59991e856315ce2aba5b7d2a7130241fe29f883b239de9dabffc377275bf5c6
     name: reviewsup
@@ -1455,4 +1470,4 @@ entries:
     urls:
     - https://f3k-tech.github.io/helm-f3k/reviewsup-0.0.1.tgz
     version: 0.0.1
-generated: "2026-11-26T07:46:38.214053717Z"
+generated: "2026-12-02T14:43:27.693262412Z"
