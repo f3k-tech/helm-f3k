@@ -22,6 +22,11 @@ secrets:
   existingSecret: ""
   appSecret: ""
   jwtPassphrase: ""
+  jwtKeys:
+    # Name of an existing Secret with the JWT key pair as private.pem and
+    # public.pem. When set, the chart does not generate its own key pair; use
+    # this when the keys come from elsewhere, such as External Secrets.
+    existingSecret: ""
   postgres:
     # existingSecret: "api-platform-postgres"
     auth:

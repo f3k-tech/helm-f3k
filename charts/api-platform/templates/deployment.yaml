@@ -225,7 +225,12 @@ spec:
             name: {{ include "api-platform.fullname" . }}-php-ini-config
         - name: jwt-keys
           secret:
-            secretName: {{ include "api-platform.fullname" . }}-jwt-keys
+            secretName: {{ .Values.secrets.jwtKeys.existingSecret | default (printf "%s-jwt-keys" (include "api-platform.fullname" .)) }}
+            items:
+              - key: private.pem
+                path: private.pem
+              - key: public.pem
+                path: public.pem
         {{- if .Values.persistence.sqlite.enabled }}
         - name: sqlite-storage
           persistentVolumeClaim:
