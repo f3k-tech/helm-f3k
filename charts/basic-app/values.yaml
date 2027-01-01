@@ -138,6 +138,15 @@ tolerations: []
 
 affinity: {}
 
+# Holds the app container back until its image exists in the registry, so the
+# kubelet never enters its image pull backoff (up to 5 minutes between attempts).
+# For review apps that are created before their build has finished.
+waitForImage:
+  enabled: false
+  image: registry.f3k.tech/docker_hub-cache/regclient/regctl:v0.11.7-alpine
+  intervalSeconds: 5
+  registrySecretName: f3k-registry
+
 initContainers: []
   # - name: <container-name>
   #   image: <container-image>

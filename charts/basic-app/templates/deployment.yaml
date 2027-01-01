@@ -31,6 +31,29 @@ spec:
       securityContext:
         {{- toYaml .Values.podSecurityContext | nindent 8 }}
       initContainers:
+        {{- if .Values.waitForImage.enabled }}
+        - name: wait-for-image
+          image: "{{ .Values.waitForImage.image }}"
+          command:
+            - /bin/sh
+            - -c
+            - |
+              until regctl manifest head "$APP_IMAGE"; do
+                echo "Waiting for $APP_IMAGE"
+                sleep "$INTERVAL_SECONDS"
+              done
+          env:
+            - name: APP_IMAGE
+              value: "{{ include "basic-app.image" . }}"
+            - name: INTERVAL_SECONDS
+              value: {{ .Values.waitForImage.intervalSeconds | quote }}
+            - name: DOCKER_CONFIG
+              value: /registry-credentials
+          volumeMounts:
+            - name: registry-credentials
+              mountPath: /registry-credentials
+              readOnly: true
+        {{- end }}
         {{- with .Values.initContainers }}
         {{- toYaml . | nindent 8 }}
         {{- end }}
@@ -38,7 +61,7 @@ spec:
         - name: {{ .Chart.Name }}
           securityContext:
             {{- toYaml .Values.securityContext | nindent 12 }}
-          image: "{{- if .Values.image.registry }}{{ .Values.image.registry }}/{{ end }}{{ .Values.image.repository }}:{{ .Values.image.tag | default .Chart.AppVersion }}"
+          image: "{{ include "basic-app.image" . }}"
           imagePullPolicy: {{ .Values.image.pullPolicy }}
           {{- if .Values.command }}
           command: {{ toYaml .Values.command | nindent 12 }}
@@ -71,6 +94,14 @@ spec:
               value: {{ .value | quote }}
             {{- end }}
       volumes:
+        {{- if .Values.waitForImage.enabled }}
+        - name: registry-credentials
+          secret:
+            secretName: {{ .Values.waitForImage.registrySecretName }}
+            items:
+              - key: .dockerconfigjson
+                path: config.json
+        {{- end }}
         {{- if .Values.appConfigMap.enabled }}
         - name: app-config
           configMap:
